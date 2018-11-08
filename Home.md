@@ -1,1 +1,1 @@
-Welcome to the ticketguardian-sdk wiki!
+Welcome to the ticketguardian-python wiki!
